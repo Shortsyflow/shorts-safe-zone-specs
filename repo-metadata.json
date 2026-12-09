@@ -1,0 +1,20 @@
+{
+  "repository": "shorts-safe-zone-specs",
+  "recommended_owner": "shortsyflow",
+  "visibility": "public",
+  "default_branch": "main",
+  "version": "1.2.0",
+  "license": "MIT",
+  "homepage": "https://shortsyflow.com/guides/youtube-shorts-safe-zones-2026",
+  "description": "MIT-licensed 1080x1920 vertical video safe-zone PNG/SVG overlays and JSON bounds (organic + sponsored ad presets) for YouTube Shorts, Instagram Reels, TikTok, FFmpeg, and Remotion.",
+  "topics": [
+    "youtube-shorts",
+    "instagram-reels",
+    "tiktok",
+    "safe-zone",
+    "vertical-video",
+    "ffmpeg",
+    "remotion",
+    "video-editing"
+  ]
+}
